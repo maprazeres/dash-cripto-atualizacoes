@@ -1,6 +1,6 @@
-{
-    "versao":  "1.25.0",
-    "sha256":  "17E97236B658222534DF1DA64D29D04C2FA50C4533CBE038D8E715C7A8A2AFA6",
+﻿{
+    "versao":  "1.25.1",
+    "sha256":  "B5E990A1296CB5150F13A216E16944E6081771E1DDB14B0C26526F3F3402F4DF",
     "arquivos":  [
                      "app.py",
                      "okx_strategy_panel.py",
@@ -8,5 +8,5 @@
                      "tema.py",
                      "atualizador.py"
                  ],
-    "notas":  "Tema escuro, botão de atualização e alerta Entrar agora"
+    "notas":  "Correção do botão de atualização"
 }
